@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Utility Hub - Free Online Tools</title>
+<meta name="description" content="Use free online tools including word counter, text tools and calculators at Smart Utility Hub.">
+.tool-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e5eaf2;
+}
+
+.tool-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(20, 43, 85, 0.14);
+}
+
+.tool-card h3 {
+    font-size: 21px;
+    margin-bottom: 14px;
+}
+
+button {
+    background: #1764ad;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #142b55;
+}
+
+input, textarea {
+    font-family: Arial, sans-serif;
+}
+<style>
+    /* Modern Smart Utility Hub Design */
+
+body {
+    background: #f7f9fc;
+    color: #172033;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #ffffff;
+    color: #172033;
+    padding: 22px 8%;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+}
+
+.logo {
+    color: #174ea6;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+nav a {
+    color: #26364d;
+    font-weight: 600;
+}
+
+.hero {
+    background: linear-gradient(135deg, #eaf2ff, #ffffff);
+    color: #172033;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 800;
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+.hero p {
+    color: #52647c;
+    font-size: 19px;
+}
+
+.search {
+    border: 1px solid #dce5f1;
+    box-shadow: 0 8px 25px rgba(20,50,90,0.08);
+}
+
+.container {
+    max-width: 1150px;
+    margin: 65px auto;
+}
+
+.container h2 {
+    font-size: 32px;
+    color: #172033;
+}
+
+.tools {
+    gap: 28px;
+}
+
+.tool-card {
+    background: #ffffff;
+    border: 1px solid #e7edf5;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(20,40,80,0.06);
+    transition: all 0.3s ease;
+}
+
+.tool-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(20,40,80,0.12);
+}
+
+.tool-card h3 {
+    color: #174ea6;
+    font-size: 22px;
+}
+
+.tool-card p {
+    color: #66758b;
+}
+
+button {
+    background: #174ea6;
+    color: #ffffff;
+    padding: 13px 22px;
+    border-radius: 9px;
+    border: none;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #103878;
+}
+
+footer {
+    background: #142b55;
+    color: white;
+    padding: 35px 20px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 60px 18px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        margin: 40px auto;
+    }
+
+    .tool-card {
+        padding: 22px;
+    }
+}
+    .tool-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e5eaf2;
+}
+
+.tool-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(20, 43, 85, 0.14);
+}
+
+.tool-card h3 {
+    font-size: 21px;
+    margin-bottom: 14px;
+}
+
+button {
+    background: #1764ad;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #142b55;
+}
+
+input, textarea {
+    font-family: Arial, sans-serif;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+}
+header {
+    background: #142b55;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(135deg, #173b75, #2878c8);
+    color: white;
+}
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+.search {
+    margin-top: 25px;
+    padding: 14px;
+    width: 90%;
+    max-width: 450px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+.container h2 {
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 30px;
+}
+.tools {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+.tool-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+}
+.tool-card h3 {
+    color: #1764ad;
+    margin-bottom: 12px;
+}
+.tool-card p {
+    line-height: 1.6;
+    color: #596579;
+}
+textarea {
+    width: 100%;
+    min-height: 120px;
+    margin-top: 15px;
+    padding: 12px;
+    border: 1px solid #ccd5e0;
+    border-radius: 8px;
+    font-size: 15px;
+    resize: vertical;
+}
+#result {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #1764ad;
+}
+footer {
+    background: #142b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 0 8px;
+    }
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Smart Utility Hub</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tools">Tools</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Free Online Tools for Everyone</h1>
+    <p>Make your daily work easier with simple, fast and free online tools.</p>
+    <input class="search" type="search" placeholder="Search for a tool..." id="searchInput">
+</section>
+
+<main class="container" id="tools">
+    <h2>Explore Our Free Tools</h2>
+
+    <div class="tools">
+        <div class="tool-card" id="wordTool">
+            <h3>Word Counter</h3>
+            <p>Count words and characters in your text instantly.</p>
+            <textarea id="textInput" placeholder="Write or paste your text here..."></textarea>
+            <p id="result">Words: 0 | Characters: 0</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>Percentage Calculator</h3>
+            <p>Calculate percentages quickly and easily.</p>
+
+<input type="number" id="percentValue" placeholder="Enter percentage (%)">
+
+<input type="number" id="totalValue" placeholder="Enter total value">
+
+<button onclick="calculatePercentage()">Calculate</button>
+
+<p id="percentageResult">Result will appear here.</p>
+        </div>
+
+        <div class="tool-card">
+            <h3>Image Resizer</h3>
+            <p><p>Resize your images easily and download them in your desired dimensions.</p>
+
+<input type="file" id="imageUpload" accept="image/*">
+
+<br><br>
+
+<label>Width (px)</label>
+<input type="number" id="imageWidth" placeholder="Enter width">
+
+<label>Height (px)</label>
+<input type="number" id="imageHeight" placeholder="Enter height">
+
+<button onclick="resizeImage()">Resize Image</button>
+
+<br><br>
+
+<canvas id="imageCanvas" style="max-width:100%;"></canvas>
+
+<br>
+
+<a id="downloadImage" style="display:none;">Download Resized Image</a> <p>Resize your images online for free. Upload, resize and download in seconds.</p>.</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 Smart Utility Hub. All rights reserved.</p>
+</footer>
+
+<script>
+const textInput = document.getElementById("textInput");
+const result = document.getElementById("result");
+
+textInput.addEventListener("input", function() {
+    const text = textInput.value.trim();
+    const words = text ? text.split(/\s+/).length : 0;
+    const characters = textInput.value.length;
+    result.textContent = "Words: " + words + " | Characters: " + characters;
+});
+
+const searchInput = document.getElementById("searchInput");
+searchInput.addEventListener("input", function() {
+    const search = searchInput.value.toLowerCase();
+    document.querySelectorAll(".tool-card").forEach(function(card) {
+        card.style.display = card.innerText.toLowerCase().includes(search) ? "block" : "none";
+    });
+});
+
+function calculatePercentage() {
+    const percentage = Number(document.getElementById("percentValue").value);
+    const total = Number(document.getElementById("totalValue").value);
+    const result = document.getElementById("percentageResult");
+
+    if (document.getElementById("percentValue").value === "" ||
+        document.getElementById("totalValue").value === "") {
+        result.textContent = "Please enter both values.";
+        return;
+    }
+
+    result.textContent = "Result: " + (percentage * total / 100);
+}
+
+function resizeImage() {
+    const file = document.getElementById("imageUpload").files[0];
+    const width = Number(document.getElementById("imageWidth").value);
+    const height = Number(document.getElementById("imageHeight").value);
+    const canvas = document.getElementById("imageCanvas");
+    const ctx = canvas.getContext("2d");
+    const download = document.getElementById("downloadImage");
+
+    if (!file || !width || !height) {
+        alert("Please upload an image and enter width and height.");
+        return;
+    }
+
+    const img = new Image();
+    img.onload = function() {
+        canvas.width = width;
+        canvas.height = height;
+        ctx.drawImage(img, 0, 0, width, height);
+
+        download.href = canvas.toDataURL("image/png");
+        download.download = "resized-image.png";
+        download.style.display = "inline-block";
+        download.textContent = "Download Resized Image";
+    };
+
+    img.src = URL.createObjectURL(file);
+}
+</script>

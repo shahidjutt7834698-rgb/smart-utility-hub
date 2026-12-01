@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Utility Hub | Free Online Tools</title>
+<meta name="description" content="Discover free, easy-to-use online tools for text, calculations and image resizing.">
+
+<style>
+:root {
+    --primary: #635bff;
+    --dark: #11152b;
+    --muted: #68738a;
+    --light: #f6f7ff;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fc;
+    color: #171b35;
+    line-height: 1.7;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+}
+header {
+    background: rgba(255,255,255,0.96);
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid #e9eaf3;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 24px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #515b73;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+nav a {
+    text-decoration: none;
+    color: #515b73;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 140px 20px 125px;
+    text-align: center;
+    overflow: visible;
+    color: #ffffff;
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(125, 115, 255, 0.45), transparent 55%),
+        linear-gradient(135deg, #080d24 0%, #171d46 50%, #39318a 100%);
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 30px;
+    background: rgba(255,255,255,0.10);
+    color: #dcd9ff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.12;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #aaa4ff;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #d4d8ef;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 57px);
+    line-height: 1.15;
+    max-width: 850px;
+    margin: auto;
+    letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+    color: #bdb8ff;
+}
+
+
+.search-wrap {
+    max-width: 570px;
+    margin: auto;
+}
+
+.search {
+    width: 100%;
+    max-width: 650px;
+    padding: 21px 28px;
+    border: 2px solid rgba(255,255,255,0.25);
+    border-radius: 50px;
+    font-size: 17px;
+    color: #20243a;
+    background: #ffffff;
+    outline: none;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.25);
+    transition: all 0.3s ease;
+}
+
+.search:focus {
+    border-color: #aaa4ff;
+    box-shadow: 0 0 0 5px rgba(170,164,255,0.2),
+                0 18px 45px rgba(0,0,0,0.25);
+}
+
+
+.hero-note {
+    font-size: 12px !important;
+    margin-top: 14px !important;
+    color: #d2d3f2 !important;
+}
+
+.container {
+    max-width: 1160px;
+    margin: 75px auto;
+    padding: 0 22px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 55px;
+    padding: 20px 15px;
+}
+
+.section-heading span {
+    display: inline-block;
+    color: #635bff;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    color: #171b35;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 14px;
+}
+
+.section-heading p {
+    color: #68738a;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.section-heading span {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.tools {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 0 30px;
+}
+.tool-c.tool-card {
+    background: #ffffff;
+    border: 1px solid #e2e5f0;
+    border-radius: 22px;
+    padding: 32px;
+    box-shadow: 0 10px 30px rgba(24, 30, 70, 0.07);
+    transition: all 0.3s ease;
+    min-width: 0;
+}
+
+.tool-card:hover {
+    transform: translateY(-8px);
+    border-color: #635bff;
+    box-shadow: 0 18px 40px rgba(99, 91, 255, 0.14);
+}ard {
+    background: var(--white);
+    border: 1px solid #e8e9f3;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 8px 30px rgba(24,30,70,0.05);
+    transition: transform .25s, box-shadow .25s;
+    min-width: 0;
+}
+
+.tool-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 17px 38px rgba(24,30,70,0.11);
+}
+.tool-card {
+    background: #ffffff;
+    border: 1px solid #e5e8f2;
+    border-radius: 22px;
+    padding: 30px;
+    box-shadow: 0 12px 35px rgba(24, 30, 70, 0.08);
+    transition: all 0.3s ease;
+    min-width: 0;
+}
+
+.tool-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(99, 91, 255, 0.13);
+    border-color: #c9c5ff;
+}
+
+.tool-card:hover {
+    transform: translateY(-7px);
+    border-color: #635bff;
+    box-shadow: 0 20px 45px rgba(99, 91, 255, 0.13);
+}
+
+.tool-icon {
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #efedff, #dcd8ff);
+    color: #5148c9;
+    font-size: 30px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 20px rgba(99, 91, 255, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.tool-card:hover .tool-icon {
+    transform: scale(1.08);
+}
+.tool-card h3 {
+    font-size: 23px;
+    font-weight: 800;
+    color: #171b35;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.tool-card p {
+    color: #68738a;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+textarea,
+.tool-input {
+    width: 100%;
+    padding: 13px;
+    margin: 7px 0;
+    border: 1px solid #dfe2ed;
+    border-radius: 9px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background: #fcfcff;
+    outline: none;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+textarea:focus,
+.tool-input:focus {
+    border-color: var(--primary);
+}
+
+.tool-button {
+    width: 100%;
+    padding: 15px 20px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #635bff, #4941d5);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(99, 91, 255, 0.25);
+    transition: all 0.3s ease;
+}
+
+.tool-button:hover {
+    background: linear-gradient(135deg, #4941d5, #342bb8);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(99, 91, 255, 0.35);
+}
+
+.tool-button:active {
+    transform: translateY(0);
+}
+
+.tool-button:hover {
+    background: linear-gradient(135deg, #4941d5, #342cae);
+    transform: translateY(-2px);
+    box-shadow: 0 11px 24px rgba(99, 91, 255, 0.3);
+}
+.result {
+    margin-top: 14px;
+    padding: 12px;
+    background: #f1f0ff;
+    color: #4038b7;
+    border-radius: 9px;
+    font-weight: 600;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.result:empty {
+    display: none;
+}
+
+.field-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.download-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 16px;
+    background: #e9e7ff;
+    color: #4038b7;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+#imageCanvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.about-section {
+    background: #ffffff;
+    padding: 85px 20px;
+    text-align: center;
+    border-top: 1px solid #ececf5;
+}
+
+.about-section h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    color: #171b35;
+    font-weight: 800;
+    margin-bottom: 18px;
+    letter-spacing: -1px;
+}
+
+.about-section p {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #68738a;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.why-section {
+    background: linear-gradient(180deg, #ffffff 0%, #f0efff 100%);
+    padding: 90px 20px;
+    text-align: center;
+    border-top: 1px solid #e9e8f5;
+}
+
+.why-section > span {
+    display: block;
+    color: #635bff;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.why-section h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+    color: #171b35;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+.why-section p {
+    color: #68738a;
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.9;
+}}
+footer {
+    background: #11152b;
+    color: #c5c9dc;
+    text-align: center;
+    padding: 38px 20px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer strong {
+    color: #ffffff;
+}
+footer a {
+    .footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    margin-top: 18px;
+}
+
+.footer-links a {
+    color: #ffffff !important;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: #aaa4ff !important;
+}
+    
+
+footer a:hover {
+    color: #aaa4ff;
+}
+@media (max-width: 850px) {
+    .tools {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 16px 5%;
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 70px 18px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .container {
+        margin: 50px auto;
+    }
+
+    .tools {
+        grid-template-columns: 1fr;
+    }
+
+    .tool-card {
+        padding: 23px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Smart <span>Utility Hub.</span></div>
+    <nav>
+    <a href="#home">Home</a>
+    <a href="#tools">All Tools</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-label">✦ SIMPLE • SMART • FREE</div>
+    <h1>Everyday Tools.<br><span>Made Simple.</span></h1>
+    <p>Discover useful online tools that make your everyday tasks faster, easier and more convenient.</p>
+
+    <div class="search-wrap">
+        <input
+            class="search"
+            type="search"
+            id="searchInput"
+            placeholder="Search tools... e.g. Word Counter"
+            aria-label="Search tools"
+        >
+    </div>
+
+    <p class="hero-note">Free online tools • Easy to use • No complicated setup</p>
+</section>
+
+<main class="container" id="tools">
+
+    <div class="section-heading">
+        <span>OUR TOOL COLLECTION</span>
+        <h2>Explore Free Tools</h2>
+        <p>Choose a tool and get your task done in seconds.</p>
+    </div>
+
+    <div class="tools">
+
+        <section class="tool-card">
+            <div class="tool-icon">📝</div>
+            <h3>Word Counter</h3>
+            <p>Count words and characters instantly while writing or editing text.</p>
+
+            <textarea id="textInput" placeholder="Write or paste your text here..."></textarea>
+
+            <div class="result" id="result">Words: 0 | Characters: 0</div>
+        </section>
+
+        <section class="tool-card">
+            <div class="tool-icon">🧮</div>
+            <h3>Percentage Calculator</h3>
+            <p>Calculate a percentage of any number quickly and easily.</p>
+
+            <label class="field-label" for="percentValue">Percentage (%)</label>
+            <input class="tool-input" type="number" id="percentValue" placeholder="e.g. 20">
+
+            <label class="field-label" for="totalValue">Total value</label>
+            <input class="tool-input" type="number" id="totalValue" placeholder="e.g. 500">
+
+            <button class="tool-button" onclick="calculatePercentage()">Calculate Now</button>
+
+            <div class="result" id="percentageResult" aria-live="polite">Your result will appear here.</div>
+        </section>
+
+        <section class="tool-card">
+            <div class="tool-icon">🖼️</div>
+            <h3>Image Resizer</h3>
+            <p>Upload an image, choose your dimensions and download the resized image.</p>
+
+            <label class="field-label" for="imageUpload">Choose an image</label>
+            <input class="tool-input" type="file" id="imageUpload" accept="image/*">
+
+            <label class="field-label" for="imageWidth">Width (pixels)</label>
+            <input class="tool-input" type="number" id="imageWidth" placeholder="e.g. 800" min="1">
+
+            <label class="field-label" for="imageHeight">Height (pixels)</label>
+            <input class="tool-input" type="number" id="imageHeight" placeholder="e.g. 600" min="1">
+
+            <button class="tool-button" onclick="resizeImage()">Resize Image</button>
+
+            <div id="imageResult" class="result" aria-live="polite"></div>
+            <canvas id="imageCanvas" hidden></canvas>
+            <a id="downloadImage" class="download-link" hidden>Download Resized Image</a>
+        </section>
+
+    </div>
+    <section class="tool-card">
+    <div class="tool-icon">🎂</div>
+    <h3>Age Calculator</h3>
+    <p>Calculate your age easily.</p>
+
+    <label class="field-label">Date of Birth</label>
+    <input class="tool-input" type="date" id="birthDate">
+
+    <button class="tool-button" onclick="calculateAge()">Calculate Age</button>
+
+    <div class="result" id="ageResult">
+        Your age will appear here.
+    </div>
+</section>
+
+<section class="tool-card">
+    <div class="tool-icon">⚖️</div>
+    <h3>BMI Calculator</h3>
+    <p>Calculate your Body Mass Index using height and weight.</p>
+
+    <label class="field-label">Weight (kg)</label>
+    <input class="tool-input" type="number" id="bmiWeight" placeholder="e.g. 70">
+
+    <label class="field-label">Height (cm)</label>
+    <input class="tool-input" type="number" id="bmiHeight" placeholder="e.g. 175">
+
+    <button class="tool-button" onclick="calculateBMI()">Calculate BMI</button>
+
+    <div class="result" id="bmiResult">
+        Your BMI will appear here.
+    </div>
+</section>
+<section class="tool-card">
+    <div class="tool-icon">📏</div>
+    <h3>Unit Converter</h3>
+    <p>Convert kilometers into miles.</p>
+
+    <label class="field-label">Kilometers</label>
+    <input class="tool-input" type="number" id="kmInput" placeholder="Enter kilometers">
+
+    <button class="tool-button" onclick="convertKm()">Convert</button>
+
+    <div class="result" id="kmResult">
+        Your result will appear here.
+    </div>
+</section>
+<section class="tool-card">
+    <div class="tool-icon">🏷️</div>
+    <h3>Discount Calculator</h3>
+    <p>Calculate the final price after discount.</p>
+
+    <label class="field-label">Original Price</label>
+    <input class="tool-input" type="number" id="originalPrice" placeholder="Enter price">
+
+    <label class="field-label">Discount (%)</label>
+    <input class="tool-input" type="number" id="discountPercent" placeholder="Enter discount">
+
+    <button class="tool-button" onclick="calculateDiscount()">Calculate Discount</button>
+
+    <div class="result" id="discountResult">
+        Your result will appear here.
+    </div>
+</section>
+<section class="tool-card">
+    <div class="tool-icon">📱</div>
+    <h3>QR Code Generator</h3>
+    <p>Create a QR code from any website link.</p>
+
+    <label class="field-label">Enter Website Link</label>
+    <input class="tool-input" type="url" id="qrInput" placeholder="https://example.com">
+
+    <button class="tool-button" onclick="generateQR()">Generate QR Code</button>
+
+    <div class="result" id="qrResult">
+        Your QR code will appear here.
+    </div>
+</section>
+<section class="tool-card">
+    <div class="tool-icon">💰</div>
+    <h3>Loan Calculator</h3>
+    <p>Calculate your estimated monthly loan payment.</p>
+
+    <label class="field-label">Loan Amount</label>
+    <input class="tool-input" type="number" id="loanAmount" placeholder="e.g. 100000">
+
+    <label class="field-label">Annual Interest Rate (%)</label>
+    <input class="tool-input" type="number" id="loanRate" placeholder="e.g. 10">
+
+    <label class="field-label">Loan Duration (Years)</label>
+    <input class="tool-input" type="number" id="loanYears" placeholder="e.g. 5">
+
+    <button class="tool-button" onclick="calculateLoan()">Calculate Loan</button>
+
+    <div class="result" id="loanResult">
+        Your monthly payment will appear here.
+    </div>
+</section>
+</main>
+<section class="about-section" id="about">
+    <h2>Tools That Make Life Easier</h2>
+    <p>Smart Utility Hub brings useful everyday tools together in one simple place. Our goal is to make online tasks easy and accessible for everyone.</p>
+</section>
+<section class="why-section">
+    <span style="color:#635bff; font-weight:800; letter-spacing:2px;">
+        WHY CHOOSE US
+    </span>
+
+    <h2>Why Choose Smart Utility Hub?</h2>
+
+    <p>
+        Smart Utility Hub provides simple, fast and free online tools
+        to make your everyday tasks easier. Calculate percentages,
+        count words and resize images in just a few clicks.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 <strong>Smart Utility Hub</strong>. All rights reserved.</p>
+    <p>Simple tools for everyday tasks.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#tools">All Tools</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+    </div>
+</footer><script>
+const textInput = document.getElementById("textInput");
+const result = document.getElementById("result");
+
+textInput.addEventListener("input", function() {
+    const text = textInput.value;
+    const trimmed = text.trim();
+    const words = trimmed ? trimmed.split(/\s+/).length : 0;
+    const characters = text.length;
+
+    result.textContent = "Words: " + words + " | Characters: " + characters;
+});
+
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", function() {
+    const search = searchInput.value.toLowerCase().trim();
+
+    document.querySelectorAll(".tool-card").forEach(function(card) {
+        card.style.display = card.innerText.toLowerCase().includes(search) ? "" : "none";
+    });
+});
+function calculateLoan() {
+    const amount = Number(document.getElementById("loanAmount").value);
+    const rate = Number(document.getElementById("loanRate").value);
+    const years = Number(document.getElementById("loanYears").value);
+    const result = document.getElementById("loanResult");
+
+    if (amount <= 0 || rate < 0 || years <= 0 ||
+        !document.getElementById("loanAmount").value ||
+        !document.getElementById("loanRate").value ||
+        !document.getElementById("loanYears").value) {
+        result.textContent = "Please enter valid loan details.";
+        return;
+    }
+
+    const months = years * 12;
+    const monthlyRate = rate / 100 / 12;
+
+    let monthlyPayment;
+
+    if (monthlyRate === 0) {
+        monthlyPayment = amount / months;
+    } else {
+        monthlyPayment = amount * monthlyRate /
+            (1 - Math.pow(1 + monthlyRate, -months));
+    }
+
+    result.textContent = "Estimated Monthly Payment: " +
+        monthlyPayment.toFixed(2);
+}
+function generateQR() {
+    const link = document.getElementById("qrInput").value.trim();
+    const result = document.getElementById("qrResult");
+
+    if (!link) {
+        result.textContent = "Please enter a website link.";
+        return;
+    }
+
+    try {
+        const url = new URL(link);
+
+        if (url.protocol !== "https:" && url.protocol !== "http:") {
+            throw new Error("Invalid link");
+        }
+
+        result.innerHTML = "";
+
+        const img = document.createElement("img");
+        img.src = "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=" + encodeURIComponent(link);
+        img.alt = "Your QR Code";
+        img.width = 200;
+        img.height = 200;
+
+        result.appendChild(img);
+
+    } catch (error) {
+        result.textContent = "Please enter a valid website link.";
+    }
+}
+function calculateDiscount() {
+    const price = Number(document.getElementById("originalPrice").value);
+    const discount = Number(document.getElementById("discountPercent").value);
+    const result = document.getElementById("discountResult");
+
+    if (price <= 0 || discount < 0 || discount > 100 ||
+        document.getElementById("originalPrice").value === "" ||
+        document.getElementById("discountPercent").value === "") {
+        result.textContent = "Please enter a valid price and discount (0–100%).";
+        return;
+    }
+
+    const savings = price * discount / 100;
+    const finalPrice = price - savings;
+
+    result.textContent = "You save: " + savings.toFixed(2) +
+        " | Final Price: " + finalPrice.toFixed(2);
+}
+function convertKm() {
+    const km = Number(document.getElementById("kmInput").value);
+    const result = document.getElementById("kmResult");
+
+    if (km <= 0 || !Number.isFinite(km)) {
+        result.textContent = "Please enter a valid number.";
+        return;
+    }
+
+    const miles = km * 0.621371;
+
+    result.textContent = km + " Kilometers = " + miles.toFixed(2) + " Miles";
+}
+function calculateBMI() {
+    const weight = Number(document.getElementById("bmiWeight").value);
+    const height = Number(document.getElementById("bmiHeight").value);
+    const result = document.getElementById("bmiResult");
+
+    if (!weight || !height || weight <= 0 || height <= 0) {
+        result.textContent = "Please enter valid weight and height.";
+        return;
+    }
+
+    const bmi = weight / ((height / 100) ** 2);
+
+    let category = "";
+
+    if (bmi < 18.5) {
+        category = "Underweight";
+    } else if (bmi < 25) {
+        category = "Normal weight";
+    } else if (bmi < 30) {
+        category = "Overweight";
+    } else {
+        category = "Obesity range";
+    }
+
+    result.textContent = "Your BMI: " + bmi.toFixed(1) + " — " + category;
+}
+function calculateAge() {
+    const birthDate = document.getElementById("birthDate").value;
+    const result = document.getElementById("ageResult");
+
+    if (!birthDate) {
+        result.textContent = "Please select your date of birth.";
+        return;
+    }
+
+    const today = new Date();
+    const dob = new Date(birthDate + "T00:00:00");
+
+    if (dob > today) {
+        result.textContent = "Date of birth cannot be in the future.";
+        return;
+    }
+
+    let years = today.getFullYear() - dob.getFullYear();
+    let months = today.getMonth() - dob.getMonth();
+    let days = today.getDate() - dob.getDate();
+
+    if (days < 0) {
+        months--;
+        const previousMonth = new Date(today.getFullYear(), today.getMonth(), 0);
+        days += previousMonth.getDate();
+    }
+
+    if (months < 0) {
+        years--;
+        months += 12;
+    }
+
+    result.textContent = "Your Age: " + years + " Years, " + months + " Months, " + days + " Days";
+}
+function calculatePercentage() {
+    const percentageField = document.getElementById("percentValue");
+    const totalField = document.getElementById("totalValue");
+    const output = document.getElementById("percentageResult");
+
+    if (percentageField.value === "" || totalField.value === "") {
+        output.textContent = "Please enter both values.";
+        return;
+    }
+
+    const percentage = Number(percentageField.value);
+    const total = Number(totalField.value);
+
+    if (!Number.isFinite(percentage) || !Number.isFinite(total)) {
+        output.textContent = "Please enter valid numbers.";
+        return;
+    }
+
+    const answer = percentage * total / 100;
+    output.textContent = "Result: " + answer.toLocaleString();
+}
+
+function resizeImage() {
+    const file = document.getElementById("imageUpload").files[0];
+    const width = Number(document.getElementById("imageWidth").value);
+    const height = Number(document.getElementById("imageHeight").value);
+    const canvas = document.getElementById("imageCanvas");
+    const output = document.getElementById("imageResult");
+    const download = document.getElementById("downloadImage");
+
+    download.hidden = true;
+    output.textContent = "";
+
+    if (!file) {
+        output.textContent = "Please choose an image first.";
+        return;
+    }
+
+    if (!width || !height || width < 1 || height < 1) {
+        output.textContent = "Please enter a valid width and height.";
+        return;
+    }
+
+    if (!file.type.startsWith("image/")) {
+        output.textContent = "Please choose a valid image file.";
+        return;
+    }
+
+    const imageURL = URL.createObjectURL(file);
+    const img = new Image();
+
+    img.onload = function() {
+        canvas.width = width;
+        canvas.height = height;
+
+        const ctx = canvas.getContext("2d");
+        ctx.drawImage(img, 0, 0, width, height);
+
+        canvas.hidden = false;
+
+        try {
+            canvas.toBlob(function(blob) {
+                URL.revokeObjectURL(imageURL);
+
+                if (!blob) {
+                    output.textContent = "Image could not be resized. Please try another image.";
+                    return;
+                }
+
+                const oldURL = download.dataset.objectUrl;
+                if (oldURL) URL.revokeObjectURL(oldURL);
+
+                const resizedURL = URL.createObjectURL(blob);
+                download.href = resizedURL;
+                download.dataset.objectUrl = resizedURL;
+                download.download = "resized-image.png";
+                download.hidden = false;
+
+                output.textContent = "Your image has been resized successfully.";
+            }, "image/png");
+        } catch (error) {
+            URL.revokeObjectURL(imageURL);
+            output.textContent = "Unable to resize this image. Please try another file.";
+        }
+    };
+
+    img.onerror = function() {
+        URL.revokeObjectURL(imageURL);
+        output.textContent = "Could not open this image. Please try another file.";
+    };
+
+    img.src = imageURL;
+}
+</script>
+
+</body>
+</html>

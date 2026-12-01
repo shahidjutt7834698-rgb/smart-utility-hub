@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Smart Utility Hub</title>
+<meta name="description" content="Contact Smart Utility Hub for questions, suggestions and feedback.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f7ff;
+    color: #11152b;
+    line-height: 1.7;
+}
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e9eaf3;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #635bff;
+}
+
+nav a {
+    text-decoration: none;
+    color: #515b73;
+    margin-left: 22px;
+    font-weight: 600;
+}
+
+.hero {
+    background: linear-gradient(125deg, #171b3b, #5147a8);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #e0e1fa;
+}
+
+.contact-box {
+    max-width: 700px;
+    margin: 55px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(24,30,70,0.06);
+}
+
+.contact-box h2 {
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    color: #68738a;
+    margin-bottom: 18px;
+}
+
+.contact-box label {
+    display: block;
+    font-weight: 600;
+    margin-top: 14px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 7px;
+    border: 1px solid #dfe2ed;
+    border-radius: 9px;
+    font: inherit;
+}
+
+.contact-box textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-box button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    background: #635bff;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-box button:hover {
+    background: #4941d5;
+}
+
+.notice {
+    font-size: 13px;
+    margin-top: 12px;
+    color: #68738a;
+}
+
+footer {
+    background: #11152b;
+    color: #c5c9dc;
+    text-align: center;
+    padding: 28px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .contact-box {
+        margin: 30px 15px;
+        padding: 23px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Smart <span>Utility Hub.</span></div>
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#tools">All Tools</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+</nav>
+</header>
+
+<section class="hero">
+    <h1>Contact Us</h1>
+    <p>We welcome your questions, suggestions and feedback.</p>
+</section>
+
+<main class="contact-box">
+    <h2>Get in Touch</h2>
+    <p>Have a question or suggestion? You can prepare a message using the form below.</p>
+
+    <form id="contactForm">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" placeholder="Write your message..." required></textarea>
+
+        <button type="submit">Prepare Email</button>
+    </form>
+
+    <p class="notice">This form opens your email application with a prepared message. It does not send or store your message automatically.</p>
+</main>
+
+<footer>
+    <p>© 2026 Smart Utility Hub. All rights reserved.</p>
+
+    <p style="margin-top:15px;">
+        <a href="index.html" style="color:white;">Home</a> |
+        <a href="index.html#tools" style="color:white;">All Tools</a> |
+        <a href="about.html" style="color:white;">About</a> |
+        <a href="contact.html" style="color:white;">Contact</a> |
+        <a href="privacy.html" style="color:white;">Privacy</a> |
+        <a href="terms.html" style="color:white;">Terms</a>
+    </p>
+</footer>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (!name || !email || !message) return;
+
+    const subject = encodeURIComponent("Contact from Smart Utility Hub");
+    const body = encodeURIComponent(
+        "Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message
+    );
+
+    window.location.href = "mailto:?subject=" + subject + "&body=" + body;
+});
+</script>
+
+</body>
+</html>
